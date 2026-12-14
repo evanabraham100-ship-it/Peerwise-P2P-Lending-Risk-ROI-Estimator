@@ -1,0 +1,11 @@
+{
+  "r2": 0.19502008475305255,
+  "mae": 21.21751937024511,
+  "rmse": 27.021245159150556,
+  "train_rows": 4800,
+  "test_rows": 1200,
+  "total_rows": 6000,
+  "seed": 42,
+  "target_definition": "Simulated 36-month total ROI: (cash repayments + recovery - principal) / principal \u00d7 100",
+  "dataset_type": "SYNTHETIC DEMONSTRATION \u2014 NOT HISTORICAL"
+}
